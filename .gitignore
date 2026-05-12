@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# Dataset folders
+class_5/
+class_6/
+class_7/
+class_8/
+class_9/
+class_10/
+class_11/
+class_12/
+
+# Vector database
+vector_db/
+
+# Binary and pickle files
+*.bin
+*.pkl
+
+# Ignore old experimental scripts
+src/embedding.py
+src/main.py
+src/main_strict_rag.py
+
+# OS files
+.DS_Store
+Thumbs.db
